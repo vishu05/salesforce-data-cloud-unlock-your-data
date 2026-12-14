@@ -1,7 +1,7 @@
 # CKD360 Agile Work Items by Role
 
 **Epic:** EPIC-CKD360-001 — Cloud Kicks Data 360 Foundation  
-**Program:** Unlock Your Data with Data 360 (Trail / Data 360 Consultant exam aligned)  
+**Program:** Cloud Kicks customer data unification & activation  
 **Cadence:** 2-week sprints | **DoD:** Peer review + Data Explorer validation + promote via data kit/Gearset + BA sign-off
 
 **Story points:** 1 / 2 / 3 / 5 / 8 / 13
@@ -16,7 +16,7 @@
 | DEV | Data / Platform Developer | Transforms, SQL insights, packaging metadata, automation |
 | SEC | Security / Privacy | Consent, data spaces, ethical use, connector scopes |
 | ARCH | Solution Architect | Target model, IR strategy, activation architecture |
-| MGR | Delivery / Product Manager | Scope, UAT, adoption, certification study plan |
+| MGR | Delivery / Product Manager | Scope, UAT, adoption |
 | INT | Integration | Connectors, streams, file drops, activation targets |
 
 ---
@@ -32,9 +32,9 @@
 | ADM-05 | Monitor stream health & refresh schedules | Task | 2 | 2 | P0 | Runbook + alert owners |
 | ADM-06 | Profile Explorer sampling routine for IR QA | Story | 3 | 3 | P0 | Weekly sample log template |
 | ADM-07 | Packaging: create DevOps data kit skeleton | Story | 4 | 5 | P0 | Kit includes streams/mappings/IR/segments stubs |
-| ADM-08 | Evaluate AgentExchange Data 360 solutions | Spike | 5 | 3 | P2 | Go/no-go note |
+| ADM-08 | Evaluate AppExchange / partner Data 360 accelerators | Spike | 5 | 3 | P2 | Go/no-go note |
 | ADM-09 | Admin troubleshooting checklist (ingest/IR/activation) | Task | 4 | 2 | P1 | In Procedures |
-| ADM-10 | Trail special org vs production license plan | Spike | 0 | 2 | P0 | Decision recorded |
+| ADM-10 | Sandbox vs production license & capacity plan | Spike | 0 | 2 | P0 | Decision recorded |
 
 ---
 
@@ -83,11 +83,11 @@
 
 | ID | Title | Type | Sprint | Points | Priority | Acceptance criteria |
 |----|-------|------|--------|--------|----------|---------------------|
-| MGR-01 | Milestone plan aligned to 6 trail sections | Story | 0 | 3 | P0 | In Sprint-Plan.md |
+| MGR-01 | Milestone plan for six delivery phases | Story | 0 | 3 | P0 | In Sprint-Plan.md |
 | MGR-02 | Stakeholder deck walkthrough | Task | 0 | 2 | P0 | Feedback logged |
 | MGR-03 | UAT scripts: ingest → IR → segment → activate | Story | 4 | 5 | P0 | Pass/fail evidence |
 | MGR-04 | Marketing Ops + Admin training | Story | 5 | 5 | P0 | Attendance ≥ 80% |
-| MGR-05 | Data 360 Consultant exam study map | Task | 0 | 2 | P1 | Linked to trail sections |
+| MGR-05 | Success metrics dashboard definition | Task | 0 | 2 | P1 | Linked to BRD KPIs |
 | MGR-06 | 30/60/90 adoption metrics review | Task | 6 | 3 | P1 | Vs BRD targets |
 
 ---
@@ -108,9 +108,9 @@
 
 ## Sprint theme summary
 
-| Sprint | Theme (trail section) |
-|--------|------------------------|
-| 0 | Core capabilities, ethics, provisioning, model blueprint |
+| Sprint | Theme |
+|--------|--------|
+| 0 | Foundations, ethics, provisioning, model blueprint |
 | 1 | Setup, connectors, CRM streams & mapping |
 | 2 | Transforms, secondary source, DMO relationships |
 | 3 | Identity resolution, insights start, activation design |

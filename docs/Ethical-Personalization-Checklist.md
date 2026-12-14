@@ -1,6 +1,6 @@
 # Ethical Personalization Checklist — CKD360
 
-Aligned to trail module **Ethical Data Use in Personalization**.
+Cloud Kicks standards for responsible personalization in Data 360.
 
 | # | Check | Owner | Done |
 |---|-------|-------|------|

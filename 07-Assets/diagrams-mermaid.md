@@ -2,11 +2,11 @@
 
 ---
 
-## 1. Trail-to-value pipeline
+## 1. Value delivery pipeline
 
 ```mermaid
 flowchart LR
-  A[Capabilities] --> B[Setup]
+  A[Foundations] --> B[Setup]
   B --> C[Connect & Model]
   C --> D[Identity]
   D --> E[Segment & Insights]

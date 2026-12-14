@@ -5,9 +5,9 @@
 | Field | Value |
 |-------|--------|
 | Document ID | BRD-CKD360-2026-001 |
-| Version | 1.0 |
+| Version | 1.1 |
 | Status | Draft for stakeholder review |
-| Trail alignment | [Unlock Your Data with Data 360](https://trailhead.salesforce.com/content/learn/trails/unlock-your-data-with-data-cloud) |
+| Product | Salesforce Data 360 |
 | Owner | Product Manager (MGR) |
 | Approvers | Business Sponsor, Architecture, Security, Marketing Ops |
 
@@ -171,7 +171,7 @@ flowchart LR
 
 | Assumption / Risk | Mitigation |
 |-------------------|------------|
-| Special Data 360 org / license available for build | Confirm license; trail org for learning only (14-day) |
+| Data 360 license available for build and production | Confirm license and sandbox strategy before Sprint 1 |
 | Source data quality poor (emails/phones) | Pre-clean + transforms before IR |
 | Over-aggressive match rules → false merges | A/B second ruleset; Profile Explorer sampling |
 | Activation latency surprises | Document SLAs; related attributes planning |

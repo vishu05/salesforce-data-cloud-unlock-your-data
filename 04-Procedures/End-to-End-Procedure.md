@@ -9,19 +9,19 @@
 
 ## 1. Purpose
 
-Operate the full path: **capabilities → setup → connect/model → identity → segment/insights → activate**, matching the Unlock Your Data with Data 360 trail.
+Operate the full path: **capabilities → setup → connect/model → identity → segment/insights → activate**.
 
 ---
 
 ## 2. Preconditions
 
-- [ ] Data 360 license (or trail special org for learning)  
+- [ ] Data 360 license on the target Salesforce org  
 - [ ] Admin / Architect access  
 - [ ] Source system credentials (CRM; commerce or file)  
 - [ ] Approved ethics / consent checklist  
 - [ ] Non-PII synthetic data for early tests  
 
-**Note:** Regular Trailhead Playgrounds do **not** support Data 360 hands-on challenges.
+**Note:** Data 360 must be enabled on the org; standard orgs without a Data 360 license cannot complete this procedure.
 
 ---
 

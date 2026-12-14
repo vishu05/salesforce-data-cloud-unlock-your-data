@@ -89,7 +89,7 @@ Full mapping workbook: `docs/data-dictionary/dmo-mapping-workbook.md`
 ### ADR-003 — Identity match starter rule
 
 **Decision:** Start with **Fuzzy Name + Normalized Email**; reconciliation prefers CRM for name, commerce for order attributes.  
-**Why:** Trail/best-practice balance of consolidation vs false merges; tune via second ruleset.
+**Why:** Balanced consolidation vs false-merge risk; tune via second ruleset.
 
 ---
 
@@ -152,7 +152,6 @@ Target data space must exist before kit deploy.
 
 | Env | Purpose |
 |-----|---------|
-| Trail / trial Data 360 org | Learning (14-day); not production |
 | Dev | Build streams/IR/segments |
 | UAT | Business acceptance with synthetic/anonymized data |
 | Prod | Live connectors + activations |

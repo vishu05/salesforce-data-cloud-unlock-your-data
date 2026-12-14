@@ -10,7 +10,7 @@
 
 ## 1. Purpose
 
-Specify user-facing and operational behavior for CKD360 across ingest, model, identity, segment, insight, and activation — aligned to the Unlock Your Data with Data 360 trail.
+Specify user-facing and operational behavior for CKD360 across ingest, model, identity, segment, insight, and activation.
 
 ---
 

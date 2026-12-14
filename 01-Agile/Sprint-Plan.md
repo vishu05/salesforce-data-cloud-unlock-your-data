@@ -1,26 +1,26 @@
 # CKD360 Sprint Plan
 
 **Epic:** EPIC-CKD360-001  
-**Trail:** Unlock Your Data with Data 360  
+**Program:** Cloud Kicks Data 360 Foundation  
 **Cadence:** 2 weeks
 
 ---
 
-## Milestone roadmap (map to trail sections)
+## Milestone roadmap
 
-| Milestone | Trail section | Target | Exit criteria |
-|-----------|---------------|--------|---------------|
-| M0 Foundations | Core capabilities | Sprint 0 | BRD + ethics checklist + exam map |
+| Milestone | Phase | Target | Exit criteria |
+|-----------|-------|--------|---------------|
+| M0 Foundations | Capabilities & ethics | Sprint 0 | BRD + ethics checklist approved |
 | M1 Platform ready | Setup & administer | Sprint 1 | Users, spaces, connectors ready |
 | M2 Data connected | Connect & model | Sprint 2 | CRM + 1 source mapped; transforms live |
 | M3 Identity trusted | Resolve identity | Sprint 3 | Ruleset published; sample profiles OK |
-| M4 Insights & segments | Segment & gain insight | Sprint 4 | Segments + insights published |
-| M5 Acting on data | Act on data | Sprint 4–5 | Activation + optional data action |
+| M4 Insights & segments | Segment & insight | Sprint 4 | Segments + insights published |
+| M5 Acting on data | Activate | Sprint 4–5 | Activation + optional data action |
 | M6 Operate & extend | Packaging / Agentforce | Sprint 5–6 | Data kit path + pilot + training |
 
 ---
 
-## Sprint 0 — Learn capabilities & blueprint
+## Sprint 0 — Foundations & blueprint
 
 ADM-01, ADM-02, ADM-10, SEC-01, ARCH-01, MGR-01, MGR-02, MGR-05
 
@@ -34,7 +34,7 @@ ARCH-06, DEV-01, DEV-02, INT-03, INT-04, ADM-05
 
 ## Sprint 3 — Identity & insight design
 
-ARCH-03, ARCH-04, ADM-06, SEC-02, DEV-03, INT start activation design
+ARCH-03, ARCH-04, ADM-06, SEC-02, DEV-03
 
 ## Sprint 4 — Segment, activate, package
 
