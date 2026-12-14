@@ -1,0 +1,44 @@
+ID,Role,Title,Type,Sprint,Points,Priority,Status
+ADM-01,ADM,Provision enable Data 360,Story,0,5,P0,To Do
+ADM-02,ADM,Assign Data 360 Architect User permsets,Story,0,3,P0,To Do
+ADM-03,ADM,Configure connectors prerequisites,Story,1,5,P0,To Do
+ADM-04,ADM,Define data spaces,Story,1,3,P0,To Do
+ADM-05,ADM,Monitor stream health,Task,2,2,P0,To Do
+ADM-06,ADM,Profile Explorer IR QA routine,Story,3,3,P0,To Do
+ADM-07,ADM,DevOps data kit skeleton,Story,4,5,P0,To Do
+ADM-08,ADM,Evaluate AgentExchange solutions,Spike,5,3,P2,To Do
+ADM-09,ADM,Admin troubleshooting checklist,Task,4,2,P1,To Do
+ADM-10,ADM,Trail org vs production license plan,Spike,0,2,P0,To Do
+DEV-01,DEV,Streaming transform normalize email phone,Story,2,5,P0,To Do
+DEV-02,DEV,Batch transform commerce orders,Story,2,8,P1,To Do
+DEV-03,DEV,Calculated insight lifetime order value,Story,3,5,P0,To Do
+DEV-04,DEV,SQL or streaming engagement insight,Story,4,5,P1,To Do
+DEV-05,DEV,Insights Builder marketer metric,Story,4,3,P1,To Do
+DEV-06,DEV,Data Action hot segment to CRM,Story,5,8,P1,To Do
+DEV-07,DEV,CLI retrieve notes for data kit,Task,4,3,P0,To Do
+DEV-08,DEV,Synthetic non-PII UAT dataset,Task,1,3,P0,To Do
+SEC-01,SEC,Ethical personalization checklist,Story,0,3,P0,To Do
+SEC-02,SEC,Consent mapping and segment filters,Story,3,5,P0,To Do
+SEC-03,SEC,Data space isolation ADR,ADR,1,3,P0,To Do
+SEC-04,SEC,Connector least privilege secrets,Story,1,3,P0,To Do
+SEC-05,SEC,Activation channel compliance review,Task,4,2,P0,To Do
+SEC-06,SEC,Retention delete request process,Spike,5,5,P1,To Do
+ARCH-01,ARCH,Customer 360 DMO target model,Story,0,5,P0,To Do
+ARCH-02,ARCH,Identity resolution strategy,Story,1,5,P0,To Do
+ARCH-03,ARCH,Second ruleset A/B plan,Story,3,3,P1,To Do
+ARCH-04,ARCH,Activation architecture,Story,3,5,P0,To Do
+ARCH-05,ARCH,Agentforce Data 360 boundary,Spike,5,5,P1,To Do
+ARCH-06,ARCH,Streaming vs batch transform ADR,ADR,2,2,P0,To Do
+MGR-01,MGR,Milestone plan six trail sections,Story,0,3,P0,To Do
+MGR-02,MGR,Stakeholder deck walkthrough,Task,0,2,P0,To Do
+MGR-03,MGR,UAT ingest IR segment activate,Story,4,5,P0,To Do
+MGR-04,MGR,Marketing Ops Admin training,Story,5,5,P0,To Do
+MGR-05,MGR,Data 360 Consultant exam study map,Task,0,2,P1,To Do
+MGR-06,MGR,Adoption metrics 30 60 90,Task,6,3,P1,To Do
+INT-01,INT,CRM Sales Service data streams,Story,1,8,P0,To Do
+INT-02,INT,Map Contact to Individual Contact Point,Story,1,5,P0,To Do
+INT-03,INT,Secondary source Commerce or file,Story,2,8,P0,To Do
+INT-04,INT,DMO relationships graph orphans,Story,2,5,P0,To Do
+INT-05,INT,Activation target configuration,Story,4,8,P0,To Do
+INT-06,INT,Related attributes activation payload,Story,4,5,P1,To Do
+INT-07,INT,Activation troubleshooting guide,Task,5,2,P1,To Do

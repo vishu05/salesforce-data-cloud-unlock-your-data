@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PermissionSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>Placeholder CRM-side access for users/integrations working with Data 360 Data Actions. Extend with object/field permissions when Data Action targets are finalized.</description>
+    <hasActivationRequired>false</hasActivationRequired>
+    <label>CKD360 CRM Data Action User</label>
+</PermissionSet>

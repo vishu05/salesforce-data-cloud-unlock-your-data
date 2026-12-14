@@ -1,0 +1,28 @@
+# Secrets & local
+.env
+.env.*
+*.pem
+*.key
+credentials.json
+sfdx-auth/
+.sf/
+.sfdx/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# Gearset / deploy artifacts with possible secrets
+06-Deployment/releases/*.html
+!06-Deployment/releases/.gitkeep
+*.log
+
+# Data extracts (never commit PII)
+**/exports/
+**/*_pii.*
+**/sample-data-real/
+
+node_modules/
